@@ -20,6 +20,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,json,txt}'],
         // Offline navigation fallback (same as current SW behaviour)
         navigateFallback: 'index.html',
+        // Соседние проекты на этом домене (например /kotik/) не должны перехватываться
+        navigateFallbackDenylist: [/^\/kotik(\/|$)/],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\/.*/i,
