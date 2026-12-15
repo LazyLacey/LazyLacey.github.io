@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.2](https://github.com/LazyLacey/LazyLacey.github.io/compare/v1.13.1...v1.13.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* не перехватывать /kotik/ service worker'ом (navigateFallbackDenylist) ([4991936](https://github.com/LazyLacey/LazyLacey.github.io/commit/499193647f1b76328bf27f2989b4cb575ccaf399))
+
 ## [1.13.1](https://github.com/LazyLacey/LazyLacey.github.io/compare/v1.13.0...v1.13.1) (2026-07-23)
 
 
